@@ -23,13 +23,28 @@ Building on my CompTIA Network+ certification and Microsoft Azure Fundamentals s
 
 ## Project Status
 
-**Status:** In Progress
+
 
 **Certification Target:** Microsoft SC-900
 
 ## Project Documentation
 
-Documentation will be added as learning modules are completed.
+### Module 1: Security, Compliance, and Identity Concepts
+
+module-01-security-concepts.md
+
+**Topics Covered:**
+- Shared Responsibility Model
+- Zero Trust
+- Defense in Depth
+- CIA Triad
+- Encryption and Hashing
+- Governance, Risk, and Compliance
+- Identity Fundamentals
+- Authentication and Authorization
+- Active Directory vs. Microsoft Entra ID
+
+**Status:** Completed
 
 ## Planned Hands-On Labs
 
