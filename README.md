@@ -31,7 +31,7 @@ Building on my CompTIA Network+ certification and Microsoft Azure Fundamentals s
 
 ### Module 1: Security, Compliance, and Identity Concepts
 
-module-01-security-concepts.md
+[View Module 1 Documentation](module-01-security-concepts.md)
 
 **Topics Covered:**
 - Shared Responsibility Model
