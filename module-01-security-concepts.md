@@ -212,3 +212,8 @@ Organizations can use both services together in hybrid identity environments.
 ## Module Status
 
 Documentation in progress.
+
+## Zero Trust and Defense in Depth Diagram
+
+<img width="802" height="1041" alt="sc900-zero-trust-defense-in-depth drawio (1)" src="https://github.com/user-attachments/assets/a7096f2c-3d06-4316-8caf-e4f6cb9ac535" />
+
