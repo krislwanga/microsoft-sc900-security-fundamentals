@@ -46,6 +46,37 @@ Building on my CompTIA Network+ certification and Microsoft Azure Fundamentals s
 
 **Status:** Completed
 
+### Module 2: Identity Principles and Concepts
+
+[View Module 2 Documentation](module-02-identity-concepts.md)
+
+**Topics Covered:**
+- Identity Fundamentals
+- Identity Providers
+- Authentication and Authorization
+- Active Directory Domain Services (AD DS)
+- Microsoft Entra ID
+- Hybrid Identity
+- Federation
+- Single Sign-On (SSO)
+- Multi-Factor Authentication (MFA)
+
+**Status:** Documentation in Progress
+
+### Module 3: Microsoft Entra Services and Identity Types
+
+[View Module 3 Documentation](module-03-microsoft-entra.md)
+
+**Topics Covered:**
+- Microsoft Entra services
+- User, device, and workload identities
+- Managed identities
+- Authentication and authorization
+- Microsoft Entra licensing fundamentals
+- Practical IAM use cases
+
+**Status:** Documentation in Progress
+
 ## Planned Hands-On Labs
 
 - Microsoft Entra ID user and group management
