@@ -95,6 +95,24 @@ Building on my CompTIA Network+ certification and Microsoft Azure Fundamentals s
 
 ## Planned Hands-On Labs
 
+## Completed Hands-On Security Labs
+
+### Lab 01: Microsoft Defender for Cloud CSPM Exploration
+
+**Objective:** Explore Microsoft Defender for Cloud security posture management capabilities.
+
+**Activities:**
+- Reviewed available Defender for Cloud views.
+- Explored security recommendations and Secure Score.
+- Investigated unavailable security dashboard information.
+- Reviewed subscription status and access permissions.
+
+**Outcome:** Completed initial exploration and documented observations, troubleshooting steps, and limitations.
+
+**Lab Documentation:** [View Lab 01: Defender for Cloud CSPM](lab-01-defender-for-cloud-cspm.md)
+
+**Status:** Completed - Exploratory Lab
+
 - Microsoft Entra ID user and group management
 - Role-Based Access Control (RBAC)
 - Multi-Factor Authentication (MFA)
