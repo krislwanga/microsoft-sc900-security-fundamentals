@@ -77,6 +77,22 @@ Building on my CompTIA Network+ certification and Microsoft Azure Fundamentals s
 
 **Status:** Documentation in Progress
 
+### Module 4: Microsoft Security Solutions, Part 1
+
+[View Module 4 Documentation](module-04-microsoft-security-solutions.md)
+
+**Topics Covered:**
+- Microsoft Security Copilot
+- Azure DDoS Protection
+- Azure Firewall
+- Azure Web Application Firewall (WAF)
+- Azure Virtual Networks and Network Security Groups
+- Azure Bastion
+- Azure Key Vault
+- Real-World Security Scenarios
+
+**Status:** Documentation Complete
+
 ## Planned Hands-On Labs
 
 - Microsoft Entra ID user and group management
